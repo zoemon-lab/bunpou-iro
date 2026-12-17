@@ -1,0 +1,27 @@
+{
+  "name": "ブンポウイロワケ｜文法の色分け",
+  "short_name": "ブンポウイロワケ",
+  "description": "文を「文節に区切る→単語に区切る→品詞をえらぶ→係り受けをつなぐ→文の成分（主語・述語・修飾語・接続語・独立語）」の順に、タップで練習して1段ずつ答えあわせ。品詞は10色、係り受けは矢印で見える化。品詞の見分け方（自立語・付属語、活用、言い",
+  "id": "/bunpou-iro/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
